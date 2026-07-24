@@ -39,13 +39,14 @@ class _MyHomePageState extends State<MyHomePage> {
           height: 700,
           width: double.infinity,
           color: Colors.cyanAccent,
-          child: Column(
+          child: Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Text("Victor is Learning Flutter"),
-              Text("Nandom is Teaching Flutter"),
-              Text("Chinazom is also a student here"),
-              Text("Flutter is interesting")
+              Container(height: 50, width: 50, color: Colors.pink),
+              Container(height: 50, width: 50, color: Colors.green),
+              Container(height: 50, width: 50, color: Colors.orange),
+              Container(height: 50, width: 50, color: Colors.purple),
             ],
           ),
         ),
